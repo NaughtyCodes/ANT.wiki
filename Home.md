@@ -16,7 +16,16 @@ Compare trends and aging of a NEWS
 Todo:
  
 <Functional Requirement>
+
+
+### ANT : Docker Deployment
  
+please find the docker image build file in git "ant_dockerfile.Dockerfile"
+
+* docker build --no-cache . -f ant_dockerfile.Dockerfile
+* docker run-p8080:8080 <docker container-image-id>
+
+
 ### ANT : High Level Design
 
 ![ant design](https://github.com/NaughtyCodes/ANT/blob/master/src/main/resources/static/screenshots/screen02.jpg)
