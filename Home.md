@@ -27,7 +27,7 @@ please find the docker image build file in git "ant_dockerfile.Dockerfile"
 
 ### docker hub link to find the image
 
-* https://cloud.docker.com/repository/docker/naughtycoder/ant
+* https://hub.docker.com/r/naughtycoder/ant
 
 * [build and run console out file link](https://raw.githubusercontent.com/NaughtyCodes/ANT/master/rawfiles/consoleout.txt)
 
