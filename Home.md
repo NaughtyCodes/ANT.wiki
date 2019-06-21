@@ -25,9 +25,13 @@ please find the docker image build file in git "ant_dockerfile.Dockerfile"
 * docker build --no-cache . -f ant_dockerfile.Dockerfile
 * docker run-p8080:8080 docker-container-image-id
 
-[build and run console out file link](https://raw.githubusercontent.com/NaughtyCodes/ANT/master/rawfiles/consoleout.txt)
+### docker hub link to find the image
 
-[ant_dockerfile.Dockerfile](https://raw.githubusercontent.com/NaughtyCodes/ANT/master/ant_dockerfile.Dockerfile)
+* https://cloud.docker.com/repository/docker/naughtycoder/ant
+
+* [build and run console out file link](https://raw.githubusercontent.com/NaughtyCodes/ANT/master/rawfiles/consoleout.txt)
+
+* [ant_dockerfile.Dockerfile](https://raw.githubusercontent.com/NaughtyCodes/ANT/master/ant_dockerfile.Dockerfile)
 
 ### ANT : High Level Design
 
